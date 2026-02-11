@@ -1,0 +1,25 @@
+Bulbasaur-Seed-Grass, Poison-Fire, Pyshic, Flying, Ice-There is a plant seed on its back right form the day this Pokemon is born, The seed slowly grows larger.
+Ivysaur-Seed-Grass, Poison-Fire, Psychic, Flying, Ice-When teh buld on its back grows large, it appears to lose the ability to stand on its hind legs.
+Venusaur-Seed-Grass, Poison-Fire, Pyshic, Flying, Ice-Its plant blooms when it is absorbing solar energy. it stays on the move to seek sunlight.
+Charmander-Lizard-Fire-Water, Ground, Rock-It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.
+Charmeleon-Flame-Fire-Water, Ground, Rock-It has a barbaric nature. In battle, it whips its fiery tail around and slashes away with sharp claws.
+Charizard-Flame-Fire, Flying-Water, Electric, Rock-It is said that Charizard's fire burns hotter if it has experienced harsh battles.
+Squirtle-Tiny Turtle-Water-Grass-Electric-When it retracts its long neck into its shell, it squirts out water with vigorous force.
+Wartortle-Turlte-Water-Grass, Electric-It is recognized as a symbol of longevity. If its shell has algae on it, that Wartortle is very old.
+Blastoise-Shellfish-Water-Grass, Electric-It crushes its foe under its heavy body to cause fainting. In a pinch, it wil withdraw inside its shell.
+Pikachu-Mouse-Electric-Ground-When it is angered, it immediately discharges teh energy stored in the pouches in its cheeks.
+Raichu-Mouse-Electric-Ground-Its tail discharges electricity into the ground, protecting it from getting shocked.
+Arbok-Cobra-Poison-Psychic, Ground-The frightening patterns on its belly have been studied. Six variatioins have been confirmed.
+Vulpix-Fox-Fire-Water, Ground, Rock-While young, it has six gorgeous tails. When it grows, several new tails are sprouted.
+Ninetales-Fox-Fire-Water, Ground, Rock-It is said to live 1,000 years, and each of its tails is loaded with supernatural powers.
+Jigglypuff-Ballon-Normal, Fairy-Steel, Poison-When its huge eyes waver, it sings a mysteriously sloothing melody that ulls its enemies to sleep.
+Wigglytuff-Ballon-Normal, Fairy-Steel, Poison-It has a very fine fur. Take care not to make it angry, or it may inflate steadily and hit with a body slam.
+Psyduck-Duck-Water-Grass, Electric-It is constantly wracked by a headache. When the headache turns intense, it begins using mysterious powers.
+Pichu-Tiny Mouse-Electric-Ground-It is unskilled at storing electric power. Any kind of shock causes it to discharge energy spontaneously.
+Haunter-Gas-Ghost, Poison-Ghost, Dark, Psychic, Ground-It likes to lurk in the dark and tap shoulders with a gaseous hand. Its touch caueses endless shuddering.
+Onix-Rock Snake-Rock, Ground-Steel, Fighting, Water, Ice, Grass, Ground-As it digs through the ground, it absorbs many hard objects. This is what makes it body so solid.
+Lickitung-Licking-Normal-Fighting-If this Pokemon's sticky saliva gets on you and you don't clean it off, and intense itch will set in. The itch won't go away, either.
+Togepi-Spike Ball-Fairy-Steel, Poison-The shell seems to be filled with joy, It is said that it will share good luck when treated kindly.
+Eevee-Evolution-Normal-Fighting-Its ability to evolve into many forms allows it to adpt smoothly and perfectly to any enivironment.
+Snorlax-Sleeping-Normal-Fighting-Its stomach can digest any kind of food, even if it happens to be moldy or rotten.
+Gyarados-Atrocious-Water, Flying-Electric, Rock-Once it appears, It goes on a rampage, It remains enraged until it demolishes everything around it.

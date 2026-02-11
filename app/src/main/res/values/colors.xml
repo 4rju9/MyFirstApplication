@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="deepSkyBlue">#00BEF7</color>
+    <color name="whiteSmoke">#F5F5F5</color>
+    <color name="home">#B740EA</color>
+    <color name="favorite">#ECC120</color>
+    <color name="settings">#84CC19</color>
+    <color name="shortcut">#FF6E40</color>
+    <color name="others">#DD2C00</color>
+    <color name="details">#6A4C43</color>
+    <color name="grey">#8C8C8C</color>
+    <color name="chessGreen">#388E3C</color>
+
+</resources>

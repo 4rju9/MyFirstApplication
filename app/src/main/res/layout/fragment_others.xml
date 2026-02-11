@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/others"
+    tools:context=".OthersFragment">
+
+    <TextView
+        android:id="@+id/tvNotesOthers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_margin="30dp"
+        android:text="@string/tvNotesIO"
+        android:textSize="30sp"
+        android:textColor="@color/whiteSmoke"
+        android:textStyle="bold"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/editTextNotesOthers"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/buttonNextOthers"
+        app:layout_constraintTop_toBottomOf="@id/tvNotesOthers"
+        android:layout_marginVertical="30dp"
+        android:layout_marginHorizontal="20dp"
+        android:paddingVertical="7dp"
+        android:paddingHorizontal="15dp"
+        android:background="@drawable/rounded_corner"
+        android:textSize="20sp"
+        android:inputType="text"
+        android:hint="@string/tvEditText"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonNextOthers"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toRightOf="@id/editTextNotesOthers"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/editTextNotesOthers"
+        app:layout_constraintBottom_toBottomOf="@id/editTextNotesOthers"
+        android:layout_marginEnd="20dp"
+        android:text="@string/tvNext"
+        android:textSize="20sp"
+        android:backgroundTint="@color/others"
+        app:cornerRadius="20dp"
+        app:strokeColor="@color/white"
+        app:strokeWidth="3dp"
+        app:elevation="10dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editTextNotesOthers"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="20dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/notesOthersContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
